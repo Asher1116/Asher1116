@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2" />
-    <img alt="Asher Norris, Content &amp; Merch Lead at Whiteface Ford and Whiteface Customs in Hereford and Amarillo, Texas" src="./assets/banner-dark.svg?v=2" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark-v2.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light-v2.svg" />
+    <img alt="Asher Norris, Content &amp; Merch Lead at Whiteface Ford and Whiteface Customs in Hereford and Amarillo, Texas" src="./assets/banner-dark-v2.svg" width="100%" />
   </picture>
 </div>
 
